@@ -2,6 +2,15 @@
 
 A Python desktop app for Windows that connects to a smartwatch over Bluetooth LE and shows information read from the watch.
 
+## Group members
+
+This university project was made as a group by:
+
+- Mahmuthan Can
+- Hasan Demirci
+- Mehmet Okçu
+- Eren Yılmaz
+
 ## Plan: how the connection is established and supported
 
 1. **Scan:** Search for nearby BLE devices and list the named ones by signal strength.
